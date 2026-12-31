@@ -1,21 +1,23 @@
 #lwkey kinda sad i need this many errors wtf
-class HandshakeError(Exception):
+class ASHTPException(Exception):
     pass
-class ParsingError(Exception):
+class HandshakeError(ASHTPException):
     pass
-class ReplayError(Exception):
+class ParsingError(ASHTPException):
     pass
-class ContentTooLarge(Exception):
+class ReplayError(ASHTPException):
     pass
-class ErrorHandlingError(Exception): #tf
+class ContentTooLarge(ASHTPException):
     pass
-class ClientTooOldError(Exception):
+class ErrorHandlingError(ASHTPException): #tf
     pass
-class KeyLacksPermissionError(Exception):
+class ClientTooOldError(ASHTPException):
     pass
-class ASHTPGeneralException(Exception):
+class KeyLacksPermissionError(ASHTPException):
     pass
-class MalformedHeader(Exception):
+class ASHTPGeneralException(ASHTPException):
     pass
-class TamperedPackage(Exception):
+class MalformedHeader(ASHTPException):
+    pass
+class TamperedPackage(ASHTPException):
     pass

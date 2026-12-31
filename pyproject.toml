@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "artystd"
-version = "0.0.2"
+version = "0.3.0"
 authors = [{ name = "Artytuihj" }]
 description = "Arty's standard library"
 
@@ -23,8 +23,8 @@ dependencies = []
 
 [project.optional-dependencies]
 clientnet = ["requests>=2.31", "cryptography>=42"]
-servernet = ["artys-std[clientnet]", "fastapi>=0.110"]
-all = ["artys-std[servernet]"]
+servernet = ["artystd[clientnet]", "fastapi>=0.110"]
+all = ["artystd[servernet]"]
 
 [tool.hatch.build.targets.sdist]
 include = [
